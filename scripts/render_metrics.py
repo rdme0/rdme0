@@ -11,6 +11,7 @@ from html import escape
 import json
 import math
 from pathlib import Path
+import time
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
@@ -39,17 +40,29 @@ def validate(data):
     return data
 
 
+def fetch(page, plugin, attempts=4):
+    # The public Insights JSON endpoints need no login or page visit. The UI
+    # page itself keeps background requests open, so waiting for it to go idle
+    # can time out even when the data is available.
+    url = f"https://metrics.lecoq.io/insights/query/rdme0/{plugin}"
+    for attempt in range(1, attempts + 1):
+        try:
+            response = page.request.get(url, timeout=60000)
+            if response.ok:
+                return response.json()
+            error = f"HTTP {response.status}"
+        except Exception as exc:  # network errors and timeouts
+            error = str(exc).splitlines()[0]
+        print(f"Metrics {plugin} attempt {attempt}/{attempts} failed: {error}")
+        if attempt < attempts:
+            time.sleep(15 * attempt)
+    raise RuntimeError(f"Metrics {plugin} unavailable: {error}")
+
+
 def refresh(page):
-    # Load the public Insights page first, using the same browser context for
-    # its documented UI and the JSON requests made by that UI. No login needed.
-    page.goto(SOURCE, wait_until="networkidle", timeout=60000)
     data = {"source": SOURCE, "user": "rdme0"}
     for plugin in ("languages", "followup", "isocalendar"):
-        response = page.request.get(
-            f"https://metrics.lecoq.io/insights/query/rdme0/{plugin}", timeout=30000
-        )
-        assert response.ok, f"Metrics {plugin}: HTTP {response.status}"
-        data[plugin] = response.json()
+        data[plugin] = fetch(page, plugin)
     validate(data)
     data["fetched_at"] = datetime.now(ZoneInfo("Asia/Seoul")).isoformat(timespec="seconds")
     return data
@@ -171,7 +184,16 @@ def main():
     with sync_playwright() as p:
         browser = p.chromium.launch(channel=args.browser_channel, headless=True)
         page = browser.new_page(viewport={"width": 800, "height": 728}, device_scale_factor=2)
-        data = refresh(page) if args.refresh else validate(json.loads(SNAPSHOT.read_text(encoding="utf-8")))
+        snapshot = lambda: validate(json.loads(SNAPSHOT.read_text(encoding="utf-8")))
+        if args.refresh:
+            try:
+                data = refresh(page)
+            except (RuntimeError, AssertionError) as exc:
+                # Keep the dashboard working on Metrics outages; flag it in CI.
+                print(f"::warning::Metrics refresh failed, using saved snapshot: {exc}")
+                data = snapshot()
+        else:
+            data = snapshot()
         # Build both variants before replacing any previously working outputs.
         rendered = {theme: dashboard(data, theme) for theme in ("dark", "light")}
         for theme, source in rendered.items():
