@@ -24,6 +24,12 @@ SNAPSHOT = ASSETS / "github-metrics-data.json"
 SOURCE = "https://github.com/lowlighter/metrics"
 PLUGINS = ("languages", "followup", "isocalendar")
 SVG_NS = "http://www.w3.org/2000/svg"
+# GitHub's contribution levels 0-4: the regular palette, and the seasonal
+# Halloween palette GitHub serves around October 31.
+CALENDAR_LEVELS = (
+    ("#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"),
+    ("#ebedf0", "#ffee4a", "#ffc501", "#fe9600", "#03001c"),
+)
 ET.register_namespace("", SVG_NS)
 
 
@@ -38,6 +44,9 @@ def validate(data):
     graph = ET.fromstring(calendar["svg"])
     allowed = {"svg", "g", "path", "filter", "feComponentTransfer", "feFuncR", "feFuncG", "feFuncB"}
     assert all(node.tag.removeprefix(f"{{{SVG_NS}}}") in allowed for node in graph.iter())
+    known = {color for scheme in CALENDAR_LEVELS for color in scheme}
+    unknown = {node.get("fill").lower() for node in graph.iter() if node.get("fill")} - known
+    assert not unknown, f"Unknown calendar colors: {unknown}"
     return data
 
 
@@ -113,14 +122,13 @@ def dashboard(data, theme):
     graph.set("y", "310")
     graph.set("width", "424")
     graph.set("height", "238")
-    colors = dict(zip(
-        ("#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"),
-        ("#233044", "#164c47", "#238b7c", "#3fcbb0", "#8af6d9") if dark
-        else ("#e2e8f0", "#bdeee2", "#6fd8bd", "#2ca891", "#087f72"),
-    ))
+    palette = (("#233044", "#164c47", "#238b7c", "#3fcbb0", "#8af6d9") if dark
+               else ("#e2e8f0", "#bdeee2", "#6fd8bd", "#2ca891", "#087f72"))
+    colors = dict(zip(CALENDAR_LEVELS[0], palette))
+    levels = {source: palette[i] for scheme in CALENDAR_LEVELS for i, source in enumerate(scheme)}
     for element in graph.iter():
-        if element.get("fill") in colors:
-            element.set("fill", colors[element.get("fill")])
+        if element.get("fill"):
+            element.set("fill", levels[element.get("fill").lower()])
     output.append(ET.tostring(graph, encoding="unicode"))
     text(44, 568, "Less", 10, muted)
     for i, color in enumerate(colors.values()):
