@@ -1888,6 +1888,11 @@
                       <path fill="#164c47" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
                       <path fill="#164c47" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.0517241379310347 0,1.0517241379310345 z" />
                       <path fill="#164c47" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.0517241379310345 1.7,2.0517241379310347 z" />
+                    </g>
+                    <g transform="translate(-8.5, 11)">
+                      <path fill="#233044" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
+                      <path fill="#233044" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z" />
+                      <path fill="#233044" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z" />
                     </g></g></g></svg>
 <text x="44" y="568" font-size="10" fill="#93a4b8" font-weight="400" >Less</text>
 <rect x="73" y="559" width="10" height="10" rx="3" fill="#233044"/>
@@ -1899,45 +1904,45 @@
 <path d="M44 588H452" stroke="#2a3543"/>
 <text x="44" y="625" font-size="22" fill="#5eead4" font-weight="600" >13 days</text>
 <text x="44" y="647" font-size="10" fill="#93a4b8" font-weight="400" >Longest streak</text>
-<text x="188" y="625" font-size="22" fill="#5eead4" font-weight="600" >5.44</text>
+<text x="188" y="625" font-size="22" fill="#5eead4" font-weight="600" >5.43</text>
 <text x="188" y="647" font-size="10" fill="#93a4b8" font-weight="400" >Daily average</text>
 <text x="332" y="625" font-size="22" fill="#5eead4" font-weight="600" >116</text>
 <text x="332" y="647" font-size="10" fill="#93a4b8" font-weight="400" >Busiest day</text>
 <text x="508" y="270" font-size="18" fill="#eef5ff" font-weight="600" >Language mix</text>
 <text x="508" y="291" font-size="11" fill="#93a4b8" font-weight="400" >By owned repository code size</text>
 <circle cx="632" cy="371" r="58" stroke="#2a3543" stroke-width="17"/>
-<circle cx="632" cy="371" r="58" stroke="#A97BFF" stroke-width="17" stroke-dasharray="223.952 364.425" stroke-dashoffset="0.000" transform="rotate(-90 632 371)"/>
-<circle cx="632" cy="371" r="58" stroke="#3178c6" stroke-width="17" stroke-dasharray="74.245 364.425" stroke-dashoffset="-225.952" transform="rotate(-90 632 371)"/>
-<circle cx="632" cy="371" r="58" stroke="#00ADD8" stroke-width="17" stroke-dasharray="10.853 364.425" stroke-dashoffset="-302.197" transform="rotate(-90 632 371)"/>
-<circle cx="632" cy="371" r="58" stroke="#663399" stroke-width="17" stroke-dasharray="9.060 364.425" stroke-dashoffset="-315.050" transform="rotate(-90 632 371)"/>
-<circle cx="632" cy="371" r="58" stroke="#93a4b8" stroke-width="17" stroke-dasharray="36.315 364.425" stroke-dashoffset="-326.110" transform="rotate(-90 632 371)"/>
+<circle cx="632" cy="371" r="58" stroke="#A97BFF" stroke-width="17" stroke-dasharray="225.519 364.425" stroke-dashoffset="0.000" transform="rotate(-90 632 371)"/>
+<circle cx="632" cy="371" r="58" stroke="#3178c6" stroke-width="17" stroke-dasharray="73.316 364.425" stroke-dashoffset="-227.519" transform="rotate(-90 632 371)"/>
+<circle cx="632" cy="371" r="58" stroke="#00ADD8" stroke-width="17" stroke-dasharray="10.696 364.425" stroke-dashoffset="-302.835" transform="rotate(-90 632 371)"/>
+<circle cx="632" cy="371" r="58" stroke="#663399" stroke-width="17" stroke-dasharray="8.925 364.425" stroke-dashoffset="-315.530" transform="rotate(-90 632 371)"/>
+<circle cx="632" cy="371" r="58" stroke="#93a4b8" stroke-width="17" stroke-dasharray="35.969 364.425" stroke-dashoffset="-326.456" transform="rotate(-90 632 371)"/>
 <text x="632" y="376" font-size="32" fill="#eef5ff" font-weight="700" text-anchor="middle">12</text>
 <text x="632" y="396" font-size="11" fill="#93a4b8" font-weight="400" text-anchor="middle">languages</text>
 <circle cx="513" cy="464" r="3" fill="#A97BFF"/>
 <text x="525" y="468" font-size="12" fill="#eef5ff" font-weight="500" >Kotlin</text>
-<text x="756" y="468" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">62.0%</text>
+<text x="756" y="468" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">62.4%</text>
 <rect x="508" y="478" width="248" height="4" rx="2" fill="#2a3543"/>
-<rect x="508" y="478" width="153.76595680799502" height="4" rx="2" fill="#A97BFF"/>
+<rect x="508" y="478" width="154.83205206730426" height="4" rx="2" fill="#A97BFF"/>
 <circle cx="513" cy="502" r="3" fill="#3178c6"/>
 <text x="525" y="506" font-size="12" fill="#eef5ff" font-weight="500" >TypeScript</text>
-<text x="756" y="506" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">20.9%</text>
+<text x="756" y="506" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">20.7%</text>
 <rect x="508" y="516" width="248" height="4" rx="2" fill="#2a3543"/>
-<rect x="508" y="516" width="51.886656372643635" height="4" rx="2" fill="#3178c6"/>
+<rect x="508" y="516" width="51.254303965503134" height="4" rx="2" fill="#3178c6"/>
 <circle cx="513" cy="540" r="3" fill="#00ADD8"/>
 <text x="525" y="544" font-size="12" fill="#eef5ff" font-weight="500" >Go</text>
 <text x="756" y="544" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">3.5%</text>
 <rect x="508" y="554" width="248" height="4" rx="2" fill="#2a3543"/>
-<rect x="508" y="554" width="8.74646893564091" height="4" rx="2" fill="#00ADD8"/>
+<rect x="508" y="554" width="8.639874079234858" height="4" rx="2" fill="#00ADD8"/>
 <circle cx="513" cy="578" r="3" fill="#663399"/>
 <text x="525" y="582" font-size="12" fill="#eef5ff" font-weight="500" >CSS</text>
 <text x="756" y="582" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">3.0%</text>
 <rect x="508" y="592" width="248" height="4" rx="2" fill="#2a3543"/>
-<rect x="508" y="592" width="7.52671942353471" height="4" rx="2" fill="#663399"/>
+<rect x="508" y="592" width="7.434989883069414" height="4" rx="2" fill="#663399"/>
 <circle cx="513" cy="616" r="3" fill="#93a4b8"/>
 <text x="525" y="620" font-size="12" fill="#eef5ff" font-weight="500" >Other</text>
-<text x="756" y="620" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">10.5%</text>
+<text x="756" y="620" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">10.4%</text>
 <rect x="508" y="630" width="248" height="4" rx="2" fill="#2a3543"/>
-<rect x="508" y="630" width="26.07419846018572" height="4" rx="2" fill="#93a4b8"/>
+<rect x="508" y="630" width="25.838780004888328" height="4" rx="2" fill="#93a4b8"/>
 <text x="28" y="702" font-size="9" fill="#93a4b8" font-weight="600" letter-spacing="1.2">METRICS INSIGHTS  /  PUBLIC GITHUB DATA</text>
 <text x="772" y="702" font-size="9" fill="#93a4b8" font-weight="400" text-anchor="end" letter-spacing="0.7">SNAPSHOT  2026.12.05 KST</text>
 </g></svg>
