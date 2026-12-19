@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="728" viewBox="0 0 800 728" fill="none" role="img" aria-labelledby="title description">
 <title id="title">rdme0 · GitHub Insights</title>
-<desc id="description">Metrics Insights snapshot from 2026.12.19. 756 pull requests, 744 merged, 79 issues. Language shares reflect repository code size. Calendar covers the past year.</desc>
+<desc id="description">Metrics Insights snapshot from 2026.12.20. 756 pull requests, 744 merged, 79 issues. Language shares reflect repository code size. Calendar covers the past year.</desc>
 <defs>
   <linearGradient id="header-glow" x1="0" y1="0" x2="800" y2="180" gradientUnits="userSpaceOnUse">
     <stop stop-color="#5eead4" stop-opacity="0.10"/><stop offset="0.55" stop-color="#0d1117" stop-opacity="0"/><stop offset="1" stop-color="#c4b5fd" stop-opacity="0.07"/>
@@ -1911,38 +1911,38 @@
 <text x="508" y="270" font-size="18" fill="#eef5ff" font-weight="600" >Language mix</text>
 <text x="508" y="291" font-size="11" fill="#93a4b8" font-weight="400" >By owned repository code size</text>
 <circle cx="632" cy="371" r="58" stroke="#2a3543" stroke-width="17"/>
-<circle cx="632" cy="371" r="58" stroke="#A97BFF" stroke-width="17" stroke-dasharray="226.433 364.425" stroke-dashoffset="0.000" transform="rotate(-90 632 371)"/>
-<circle cx="632" cy="371" r="58" stroke="#3178c6" stroke-width="17" stroke-dasharray="72.800 364.425" stroke-dashoffset="-228.433" transform="rotate(-90 632 371)"/>
-<circle cx="632" cy="371" r="58" stroke="#00ADD8" stroke-width="17" stroke-dasharray="10.609 364.425" stroke-dashoffset="-303.233" transform="rotate(-90 632 371)"/>
-<circle cx="632" cy="371" r="58" stroke="#663399" stroke-width="17" stroke-dasharray="8.850 364.425" stroke-dashoffset="-315.842" transform="rotate(-90 632 371)"/>
-<circle cx="632" cy="371" r="58" stroke="#93a4b8" stroke-width="17" stroke-dasharray="35.733 364.425" stroke-dashoffset="-326.692" transform="rotate(-90 632 371)"/>
+<circle cx="632" cy="371" r="58" stroke="#A97BFF" stroke-width="17" stroke-dasharray="227.216 364.425" stroke-dashoffset="0.000" transform="rotate(-90 632 371)"/>
+<circle cx="632" cy="371" r="58" stroke="#3178c6" stroke-width="17" stroke-dasharray="72.348 364.425" stroke-dashoffset="-229.216" transform="rotate(-90 632 371)"/>
+<circle cx="632" cy="371" r="58" stroke="#00ADD8" stroke-width="17" stroke-dasharray="10.533 364.425" stroke-dashoffset="-303.565" transform="rotate(-90 632 371)"/>
+<circle cx="632" cy="371" r="58" stroke="#663399" stroke-width="17" stroke-dasharray="8.785 364.425" stroke-dashoffset="-316.098" transform="rotate(-90 632 371)"/>
+<circle cx="632" cy="371" r="58" stroke="#93a4b8" stroke-width="17" stroke-dasharray="35.542 364.425" stroke-dashoffset="-326.883" transform="rotate(-90 632 371)"/>
 <text x="632" y="376" font-size="32" fill="#eef5ff" font-weight="700" text-anchor="middle">12</text>
 <text x="632" y="396" font-size="11" fill="#93a4b8" font-weight="400" text-anchor="middle">languages</text>
 <circle cx="513" cy="464" r="3" fill="#A97BFF"/>
 <text x="525" y="468" font-size="12" fill="#eef5ff" font-weight="500" >Kotlin</text>
-<text x="756" y="468" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">62.7%</text>
+<text x="756" y="468" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">62.9%</text>
 <rect x="508" y="478" width="248" height="4" rx="2" fill="#2a3543"/>
-<rect x="508" y="478" width="155.454392680422" height="4" rx="2" fill="#A97BFF"/>
+<rect x="508" y="478" width="155.98741702361477" height="4" rx="2" fill="#A97BFF"/>
 <circle cx="513" cy="502" r="3" fill="#3178c6"/>
 <text x="525" y="506" font-size="12" fill="#eef5ff" font-weight="500" >TypeScript</text>
-<text x="756" y="506" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">20.5%</text>
+<text x="756" y="506" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">20.4%</text>
 <rect x="508" y="516" width="248" height="4" rx="2" fill="#2a3543"/>
-<rect x="508" y="516" width="50.90300270486705" height="4" rx="2" fill="#3178c6"/>
+<rect x="508" y="516" width="50.595880366573034" height="4" rx="2" fill="#3178c6"/>
 <circle cx="513" cy="540" r="3" fill="#00ADD8"/>
 <text x="525" y="544" font-size="12" fill="#eef5ff" font-weight="500" >Go</text>
-<text x="756" y="544" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">3.5%</text>
+<text x="756" y="544" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">3.4%</text>
 <rect x="508" y="554" width="248" height="4" rx="2" fill="#2a3543"/>
-<rect x="508" y="554" width="8.580655663981085" height="4" rx="2" fill="#00ADD8"/>
+<rect x="508" y="554" width="8.528884434552891" height="4" rx="2" fill="#00ADD8"/>
 <circle cx="513" cy="578" r="3" fill="#663399"/>
 <text x="525" y="582" font-size="12" fill="#eef5ff" font-weight="500" >CSS</text>
 <text x="756" y="582" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">3.0%</text>
 <rect x="508" y="592" width="248" height="4" rx="2" fill="#2a3543"/>
-<rect x="508" y="592" width="7.384029844269613" height="4" rx="2" fill="#663399"/>
+<rect x="508" y="592" width="7.3394784348968996" height="4" rx="2" fill="#663399"/>
 <circle cx="513" cy="616" r="3" fill="#93a4b8"/>
 <text x="525" y="620" font-size="12" fill="#eef5ff" font-weight="500" >Other</text>
-<text x="756" y="620" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">10.4%</text>
+<text x="756" y="620" font-size="12" fill="#93a4b8" font-weight="400" text-anchor="end">10.3%</text>
 <rect x="508" y="630" width="248" height="4" rx="2" fill="#2a3543"/>
-<rect x="508" y="630" width="25.677919106460255" height="4" rx="2" fill="#93a4b8"/>
+<rect x="508" y="630" width="25.5483397403624" height="4" rx="2" fill="#93a4b8"/>
 <text x="28" y="702" font-size="9" fill="#93a4b8" font-weight="600" letter-spacing="1.2">METRICS INSIGHTS  /  PUBLIC GITHUB DATA</text>
-<text x="772" y="702" font-size="9" fill="#93a4b8" font-weight="400" text-anchor="end" letter-spacing="0.7">SNAPSHOT  2026.12.19 KST</text>
+<text x="772" y="702" font-size="9" fill="#93a4b8" font-weight="400" text-anchor="end" letter-spacing="0.7">SNAPSHOT  2026.12.20 KST</text>
 </g></svg>
